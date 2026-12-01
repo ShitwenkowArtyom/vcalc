@@ -1,3 +1,5 @@
+base.conf
+logs/
 html/
 latex/
 server
