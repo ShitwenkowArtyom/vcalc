@@ -1,6 +1,5 @@
 #include "CryptoAuth.h"
 
-#include <cryptopp/cryptlib.h>
 #include <cryptopp/filters.h>
 #include <cryptopp/hex.h>
 #include <cryptopp/sha.h>
@@ -30,37 +29,22 @@ bool CryptoAuth::verifyHashSha1(
     const std::string& password
 ) {
     try {
-        std::string binaryHash;
-
-        CryptoPP::StringSource(
-            hashHex,
-            true,
-            new CryptoPP::HexDecoder(
-                new CryptoPP::StringSink(binaryHash)
-            )
-        );
-
-        std::string data = binaryHash;
-        data.append(saltHex);
-        data.append(password);
-
-        bool verified = false;
+        std::string data = saltHex + password;
+        std::string binary;
 
         CryptoPP::SHA1 sha1;
-
         CryptoPP::StringSource(
-            data,
-            true,
-            new CryptoPP::HashVerificationFilter(
-                sha1,
-                new CryptoPP::ArraySink(
-                    reinterpret_cast<CryptoPP::byte*>(&verified),
-                    sizeof(verified)
-                )
-            )
+            data, true,
+            new CryptoPP::HashFilter(sha1, new CryptoPP::StringSink(binary))
         );
 
-        return verified;
+        std::string hex;
+        CryptoPP::StringSource(
+            binary, true,
+            new CryptoPP::HexEncoder(new CryptoPP::StringSink(hex))
+        );
+
+        return hex == hashHex;
     } catch (const CryptoPP::Exception&) {
         return false;
     }
