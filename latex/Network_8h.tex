@@ -1,0 +1,105 @@
+\doxysection{Файл Network.\+h}
+\hypertarget{Network_8h}{}\label{Network_8h}\index{Network.h@{Network.h}}
+{\ttfamily \#include $<$cstddef$>$}\newline
+{\ttfamily \#include $<$string$>$}\newline
+Граф включаемых заголовочных файлов для Network.\+h\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=196pt]{Network_8h__incl}
+\end{center}
+\end{figure}
+Граф файлов, в которые включается этот файл\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{Network_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Функции}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{Network_8h_aadce57593e304723ee7fcd25884eb783}{set\+Socket\+Timeouts}} (int socket, int seconds)
+\begin{DoxyCompactList}\small\item\em Ставит таймауты на сокет \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{Network_8h_a656ac6ce5d2dff277f5e9ae01cb9f03d}{send\+All}} (int socket, const std\+::string \&data)
+\begin{DoxyCompactList}\small\item\em Отправляет все данные через сокет \end{DoxyCompactList}\item 
+std\+::string \mbox{\hyperlink{Network_8h_a88e421e81566c9dda912b7fc5e1c6336}{recv\+Message}} (int socket)
+\begin{DoxyCompactList}\small\item\em Принимает сообщение из сокета \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{Network_8h_a05922d087c69c7c9c08cf4ee9041ac7f}{recv\+Exact}} (int socket, void \texorpdfstring{$\ast$}{*}buffer, std\+::size\+\_\+t size)
+\begin{DoxyCompactList}\small\item\em Принимает ровно size байт в буфер \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Функции}
+\Hypertarget{Network_8h_a05922d087c69c7c9c08cf4ee9041ac7f}\label{Network_8h_a05922d087c69c7c9c08cf4ee9041ac7f} 
+\index{Network.h@{Network.h}!recvExact@{recvExact}}
+\index{recvExact@{recvExact}!Network.h@{Network.h}}
+\doxysubsubsection{\texorpdfstring{recvExact()}{recvExact()}}
+{\footnotesize\ttfamily void recv\+Exact (\begin{DoxyParamCaption}\item[{int}]{socket,  }\item[{void \texorpdfstring{$\ast$}{*}}]{buffer,  }\item[{std\+::size\+\_\+t}]{size }\end{DoxyParamCaption})}
+
+
+
+Принимает ровно size байт в буфер 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em socket} & дескриптор сокета \\
+\hline
+{\em buffer} & буфер для приёма \\
+\hline
+{\em size} & количество байт \\
+\hline
+\end{DoxyParams}
+\Hypertarget{Network_8h_a88e421e81566c9dda912b7fc5e1c6336}\label{Network_8h_a88e421e81566c9dda912b7fc5e1c6336} 
+\index{Network.h@{Network.h}!recvMessage@{recvMessage}}
+\index{recvMessage@{recvMessage}!Network.h@{Network.h}}
+\doxysubsubsection{\texorpdfstring{recvMessage()}{recvMessage()}}
+{\footnotesize\ttfamily std\+::string recv\+Message (\begin{DoxyParamCaption}\item[{int}]{socket }\end{DoxyParamCaption})}
+
+
+
+Принимает сообщение из сокета 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em socket} & дескриптор сокета \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+принятая строка 
+\end{DoxyReturn}
+\Hypertarget{Network_8h_a656ac6ce5d2dff277f5e9ae01cb9f03d}\label{Network_8h_a656ac6ce5d2dff277f5e9ae01cb9f03d} 
+\index{Network.h@{Network.h}!sendAll@{sendAll}}
+\index{sendAll@{sendAll}!Network.h@{Network.h}}
+\doxysubsubsection{\texorpdfstring{sendAll()}{sendAll()}}
+{\footnotesize\ttfamily void send\+All (\begin{DoxyParamCaption}\item[{int}]{socket,  }\item[{const std\+::string \&}]{data }\end{DoxyParamCaption})}
+
+
+
+Отправляет все данные через сокет 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em socket} & дескриптор сокета \\
+\hline
+{\em data} & данные для отправки \\
+\hline
+\end{DoxyParams}
+\Hypertarget{Network_8h_aadce57593e304723ee7fcd25884eb783}\label{Network_8h_aadce57593e304723ee7fcd25884eb783} 
+\index{Network.h@{Network.h}!setSocketTimeouts@{setSocketTimeouts}}
+\index{setSocketTimeouts@{setSocketTimeouts}!Network.h@{Network.h}}
+\doxysubsubsection{\texorpdfstring{setSocketTimeouts()}{setSocketTimeouts()}}
+{\footnotesize\ttfamily void set\+Socket\+Timeouts (\begin{DoxyParamCaption}\item[{int}]{socket,  }\item[{int}]{seconds }\end{DoxyParamCaption})}
+
+
+
+Ставит таймауты на сокет 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em socket} & дескриптор сокета \\
+\hline
+{\em seconds} & таймаут в секундах \\
+\hline
+\end{DoxyParams}

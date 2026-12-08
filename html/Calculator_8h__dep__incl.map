@@ -1,0 +1,11 @@
+<map id="Calculator.h" name="Calculator.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="84,5,183,31"/>
+<area shape="rect" id="Node000002" href="$Calculator_8cpp.html" title=" " alt="" coords="5,79,120,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="114,43,76,80,72,77,110,39"/>
+<area shape="rect" id="Node000003" href="$ClientHandler_8h.html" title=" " alt="" coords="144,79,267,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="157,39,196,77,192,80,153,43"/>
+<area shape="rect" id="Node000004" href="$ClientHandler_8cpp.html" title=" " alt="" coords="67,152,205,177"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="186,116,149,154,145,150,183,112"/>
+<area shape="rect" id="Node000005" href="$Server_8cpp.html" title=" " alt="" coords="229,152,320,177"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="228,112,265,150,262,154,224,116"/>
+</map>

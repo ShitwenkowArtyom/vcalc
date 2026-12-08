@@ -1,0 +1,105 @@
+\doxysection{Класс Logger}
+\hypertarget{classLogger}{}\label{classLogger}\index{Logger@{Logger}}
+
+
+Журнал событий сервера  
+
+
+
+
+{\ttfamily \#include $<$Logger.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classLogger_aefffc02e0c6c0ab09ec1f77fe35f6439}{Logger}} ()=delete
+\item 
+\mbox{\hyperlink{classLogger_ad4b5033e348f053b9788bfd7666cbc34}{Logger}} (const std\+::string \&file\+Name)
+\begin{DoxyCompactList}\small\item\em Открывает файл журнала \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classLogger_a982d0787cc43350bc914fe5ed72f69c9}{log\+Error}} (const std\+::string \&msg)
+\begin{DoxyCompactList}\small\item\em Записывает сообщение об ошибке \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classLogger_a9c03a110b6c88f0a1247a8940232ecda}{log\+Warning}} (const std\+::string \&msg)
+\begin{DoxyCompactList}\small\item\em Записывает предупреждение \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classLogger_a149be49eef4e894acfb90d6495f5c980}{log\+Info}} (const std\+::string \&msg)
+\begin{DoxyCompactList}\small\item\em Записывает информационное сообщение \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Журнал событий сервера 
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classLogger_aefffc02e0c6c0ab09ec1f77fe35f6439}\label{classLogger_aefffc02e0c6c0ab09ec1f77fe35f6439} 
+\index{Logger@{Logger}!Logger@{Logger}}
+\index{Logger@{Logger}!Logger@{Logger}}
+\doxysubsubsection{\texorpdfstring{Logger()}{Logger()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily Logger\+::\+Logger (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [delete]}}
+
+\Hypertarget{classLogger_ad4b5033e348f053b9788bfd7666cbc34}\label{classLogger_ad4b5033e348f053b9788bfd7666cbc34} 
+\index{Logger@{Logger}!Logger@{Logger}}
+\index{Logger@{Logger}!Logger@{Logger}}
+\doxysubsubsection{\texorpdfstring{Logger()}{Logger()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily Logger\+::\+Logger (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{file\+Name }\end{DoxyParamCaption})}
+
+
+
+Открывает файл журнала 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em file\+Name} & путь к файлу \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Методы}
+\Hypertarget{classLogger_a982d0787cc43350bc914fe5ed72f69c9}\label{classLogger_a982d0787cc43350bc914fe5ed72f69c9} 
+\index{Logger@{Logger}!logError@{logError}}
+\index{logError@{logError}!Logger@{Logger}}
+\doxysubsubsection{\texorpdfstring{logError()}{logError()}}
+{\footnotesize\ttfamily void Logger\+::log\+Error (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{msg }\end{DoxyParamCaption})}
+
+
+
+Записывает сообщение об ошибке 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em msg} & текст сообщения \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classLogger_a149be49eef4e894acfb90d6495f5c980}\label{classLogger_a149be49eef4e894acfb90d6495f5c980} 
+\index{Logger@{Logger}!logInfo@{logInfo}}
+\index{logInfo@{logInfo}!Logger@{Logger}}
+\doxysubsubsection{\texorpdfstring{logInfo()}{logInfo()}}
+{\footnotesize\ttfamily void Logger\+::log\+Info (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{msg }\end{DoxyParamCaption})}
+
+
+
+Записывает информационное сообщение 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em msg} & текст сообщения \\
+\hline
+\end{DoxyParams}
+\Hypertarget{classLogger_a9c03a110b6c88f0a1247a8940232ecda}\label{classLogger_a9c03a110b6c88f0a1247a8940232ecda} 
+\index{Logger@{Logger}!logWarning@{logWarning}}
+\index{logWarning@{logWarning}!Logger@{Logger}}
+\doxysubsubsection{\texorpdfstring{logWarning()}{logWarning()}}
+{\footnotesize\ttfamily void Logger\+::log\+Warning (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{msg }\end{DoxyParamCaption})}
+
+
+
+Записывает предупреждение 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em msg} & текст сообщения \\
+\hline
+\end{DoxyParams}
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{Logger_8h}{Logger.\+h}}\item 
+\mbox{\hyperlink{Logger_8cpp}{Logger.\+cpp}}\end{DoxyCompactItemize}

@@ -1,7 +1,5 @@
 base.conf
 *.log
-html/
-latex/
 server
 test
 *.o

@@ -1,0 +1,87 @@
+\doxysection{Класс Auth\+Base}
+\hypertarget{classAuthBase}{}\label{classAuthBase}\index{AuthBase@{AuthBase}}
+
+
+База пользователей (строки формата логин\+:пароль)  
+
+
+
+
+{\ttfamily \#include $<$Auth\+Base.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classAuthBase_aea12b8628b1c6a85b4c59452c7aa6591}{load}} (const std\+::string \&file\+Name)
+\begin{DoxyCompactList}\small\item\em Загружает базу из файла \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classAuthBase_a60379fccae56c452b9306ef2e06b6eae}{get\+Password}} (const std\+::string \&login, std\+::string \&password) const
+\begin{DoxyCompactList}\small\item\em Ищет пароль по логину \end{DoxyCompactList}\item 
+std\+::size\+\_\+t \mbox{\hyperlink{classAuthBase_af0cbb343b255aee613ed19ffd03de742}{size}} () const
+\begin{DoxyCompactList}\small\item\em Возвращает количество пользователей \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+База пользователей (строки формата логин\+:пароль) 
+
+\doxysubsection{Методы}
+\Hypertarget{classAuthBase_a60379fccae56c452b9306ef2e06b6eae}\label{classAuthBase_a60379fccae56c452b9306ef2e06b6eae} 
+\index{AuthBase@{AuthBase}!getPassword@{getPassword}}
+\index{getPassword@{getPassword}!AuthBase@{AuthBase}}
+\doxysubsubsection{\texorpdfstring{getPassword()}{getPassword()}}
+{\footnotesize\ttfamily bool Auth\+Base\+::get\+Password (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{login,  }\item[{std\+::string \&}]{password }\end{DoxyParamCaption}) const}
+
+
+
+Ищет пароль по логину 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em login} & логин пользователя \\
+\hline
+{\em password} & сюда записывается найденный пароль \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true если пользователь найден 
+\end{DoxyReturn}
+\Hypertarget{classAuthBase_aea12b8628b1c6a85b4c59452c7aa6591}\label{classAuthBase_aea12b8628b1c6a85b4c59452c7aa6591} 
+\index{AuthBase@{AuthBase}!load@{load}}
+\index{load@{load}!AuthBase@{AuthBase}}
+\doxysubsubsection{\texorpdfstring{load()}{load()}}
+{\footnotesize\ttfamily void Auth\+Base\+::load (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{file\+Name }\end{DoxyParamCaption})}
+
+
+
+Загружает базу из файла 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em file\+Name} & путь к файлу \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{classFileError}{File\+Error}} & если файл не открылся \\
+\hline
+{\em \doxylink{classAuthError}{Auth\+Error}} & если строка без двоеточия \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{classAuthBase_af0cbb343b255aee613ed19ffd03de742}\label{classAuthBase_af0cbb343b255aee613ed19ffd03de742} 
+\index{AuthBase@{AuthBase}!size@{size}}
+\index{size@{size}!AuthBase@{AuthBase}}
+\doxysubsubsection{\texorpdfstring{size()}{size()}}
+{\footnotesize\ttfamily std\+::size\+\_\+t Auth\+Base\+::size (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Возвращает количество пользователей 
+
+\begin{DoxyReturn}{Возвращает}
+количество пользователей в базе 
+\end{DoxyReturn}
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{AuthBase_8h}{Auth\+Base.\+h}}\item 
+\mbox{\hyperlink{AuthBase_8cpp}{Auth\+Base.\+cpp}}\end{DoxyCompactItemize}

@@ -1,0 +1,253 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>vcalc: Класс CryptoAuth</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">vcalc<span id="projectnumber">&#160;1.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-static-methods">Открытые статические члены</a> &#124;
+<a href="#pub-static-attribs">Статические открытые данные</a> &#124;
+<a href="classCryptoAuth-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle"><div class="title">Класс CryptoAuth</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Криптографическая проверка аутентификации  
+ <a href="classCryptoAuth.html#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="CryptoAuth_8h_source.html">CryptoAuth.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
+Открытые статические члены</h2></td></tr>
+<tr class="memitem:a97130c02f098aabd87f515763e92bdcd" id="r_a97130c02f098aabd87f515763e92bdcd"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCryptoAuth.html#a97130c02f098aabd87f515763e92bdcd">verifyHashSha1</a> (const std::string &amp;hashHex, const std::string &amp;saltHex, const std::string &amp;password)</td></tr>
+<tr class="memdesc:a97130c02f098aabd87f515763e92bdcd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет хеш SHA1(соль + пароль)  <br /></td></tr>
+<tr class="separator:a97130c02f098aabd87f515763e92bdcd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a74cee2c9ea832a8876ad752c6857e565" id="r_a74cee2c9ea832a8876ad752c6857e565"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCryptoAuth.html#a74cee2c9ea832a8876ad752c6857e565">isHexUpper</a> (const std::string &amp;s)</td></tr>
+<tr class="memdesc:a74cee2c9ea832a8876ad752c6857e565"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет, что строка состоит из hex-символов в верхнем регистре  <br /></td></tr>
+<tr class="separator:a74cee2c9ea832a8876ad752c6857e565"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-attribs" name="pub-static-attribs"></a>
+Статические открытые данные</h2></td></tr>
+<tr class="memitem:aa18395edf1840048f9c92346b0bb352c" id="r_aa18395edf1840048f9c92346b0bb352c"><td class="memItemLeft" align="right" valign="top">static constexpr std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCryptoAuth.html#aa18395edf1840048f9c92346b0bb352c">SALT_HEX_LEN</a> = 16</td></tr>
+<tr class="memdesc:aa18395edf1840048f9c92346b0bb352c"><td class="mdescLeft">&#160;</td><td class="mdescRight">длина соли в hex-символах  <br /></td></tr>
+<tr class="separator:aa18395edf1840048f9c92346b0bb352c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9f8c6692149e865c5e03fb2e34cbf9f3" id="r_a9f8c6692149e865c5e03fb2e34cbf9f3"><td class="memItemLeft" align="right" valign="top">static constexpr std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCryptoAuth.html#a9f8c6692149e865c5e03fb2e34cbf9f3">HASH_HEX_LEN</a> = 40</td></tr>
+<tr class="memdesc:a9f8c6692149e865c5e03fb2e34cbf9f3"><td class="mdescLeft">&#160;</td><td class="mdescRight">длина хеша SHA-1 в hex-символах  <br /></td></tr>
+<tr class="separator:a9f8c6692149e865c5e03fb2e34cbf9f3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Криптографическая проверка аутентификации </p>
+</div><h2 class="groupheader">Методы</h2>
+<a id="a74cee2c9ea832a8876ad752c6857e565" name="a74cee2c9ea832a8876ad752c6857e565"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a74cee2c9ea832a8876ad752c6857e565">&#9670;&#160;</a></span>isHexUpper()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool CryptoAuth::isHexUpper </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>s</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Проверяет, что строка состоит из hex-символов в верхнем регистре </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">s</td><td>проверяемая строка </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true если строка корректная </dd></dl>
+
+</div>
+</div>
+<a id="a97130c02f098aabd87f515763e92bdcd" name="a97130c02f098aabd87f515763e92bdcd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a97130c02f098aabd87f515763e92bdcd">&#9670;&#160;</a></span>verifyHashSha1()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool CryptoAuth::verifyHashSha1 </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>hashHex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>saltHex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>password</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Проверяет хеш SHA1(соль + пароль) </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">hashHex</td><td>ожидаемый хеш </td></tr>
+    <tr><td class="paramname">saltHex</td><td>соль </td></tr>
+    <tr><td class="paramname">password</td><td>пароль </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true если хеш совпал </dd></dl>
+
+</div>
+</div>
+<h2 class="groupheader">Данные класса</h2>
+<a id="a9f8c6692149e865c5e03fb2e34cbf9f3" name="a9f8c6692149e865c5e03fb2e34cbf9f3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9f8c6692149e865c5e03fb2e34cbf9f3">&#9670;&#160;</a></span>HASH_HEX_LEN</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr std::size_t CryptoAuth::HASH_HEX_LEN = 40</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>длина хеша SHA-1 в hex-символах </p>
+
+</div>
+</div>
+<a id="aa18395edf1840048f9c92346b0bb352c" name="aa18395edf1840048f9c92346b0bb352c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa18395edf1840048f9c92346b0bb352c">&#9670;&#160;</a></span>SALT_HEX_LEN</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr std::size_t CryptoAuth::SALT_HEX_LEN = 16</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>длина соли в hex-символах </p>
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li><a class="el" href="CryptoAuth_8h_source.html">CryptoAuth.h</a></li>
+<li><a class="el" href="CryptoAuth_8cpp.html">CryptoAuth.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8
+</small></address>
+</body>
+</html>

@@ -1,0 +1,22 @@
+\doxysection{Auth\+Base.\+h}
+\hypertarget{AuthBase_8h_source}{}\label{AuthBase_8h_source}\mbox{\hyperlink{AuthBase_8h}{См. документацию.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <cstddef>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <map>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00006\ }
+\DoxyCodeLine{00010\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classAuthBase}{AuthBase}}\ \{}
+\DoxyCodeLine{00011\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00018\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAuthBase_aea12b8628b1c6a85b4c59452c7aa6591}{load}}(\textcolor{keyword}{const}\ std::string\&\ fileName);}
+\DoxyCodeLine{00019\ }
+\DoxyCodeLine{00026\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classAuthBase_a60379fccae56c452b9306ef2e06b6eae}{getPassword}}(\textcolor{keyword}{const}\ std::string\&\ login,\ std::string\&\ password)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00032\ \ \ \ \ std::size\_t\ \mbox{\hyperlink{classAuthBase_af0cbb343b255aee613ed19ffd03de742}{size}}()\ \textcolor{keyword}{const};}
+\DoxyCodeLine{00033\ }
+\DoxyCodeLine{00034\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00035\ \ \ \ \ std::map<std::string,\ std::string>\ base;\ }
+\DoxyCodeLine{00036\ \};}
+
+\end{DoxyCode}

@@ -1,0 +1,64 @@
+\doxysection{Класс Client\+Handler}
+\hypertarget{classClientHandler}{}\label{classClientHandler}\index{ClientHandler@{ClientHandler}}
+
+
+Обработчик одного клиентского соединения  
+
+
+
+
+{\ttfamily \#include $<$Client\+Handler.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classClientHandler_a01c9838793faec103b90ef821ecd1da5}{Client\+Handler}} (int socket, const std\+::string \&peer, \mbox{\hyperlink{classLogger}{Logger}} \&logger, const \mbox{\hyperlink{classAuthBase}{Auth\+Base}} \&auth)
+\begin{DoxyCompactList}\small\item\em Конструктор обработчика \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classClientHandler_a51bc7a8d97802d84b6e62832ef278f58}{handle}} ()
+\begin{DoxyCompactList}\small\item\em Аутентификация и обработка векторов \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Обработчик одного клиентского соединения 
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classClientHandler_a01c9838793faec103b90ef821ecd1da5}\label{classClientHandler_a01c9838793faec103b90ef821ecd1da5} 
+\index{ClientHandler@{ClientHandler}!ClientHandler@{ClientHandler}}
+\index{ClientHandler@{ClientHandler}!ClientHandler@{ClientHandler}}
+\doxysubsubsection{\texorpdfstring{ClientHandler()}{ClientHandler()}}
+{\footnotesize\ttfamily Client\+Handler\+::\+Client\+Handler (\begin{DoxyParamCaption}\item[{int}]{socket,  }\item[{const std\+::string \&}]{peer,  }\item[{\mbox{\hyperlink{classLogger}{Logger}} \&}]{logger,  }\item[{const \mbox{\hyperlink{classAuthBase}{Auth\+Base}} \&}]{auth }\end{DoxyParamCaption})}
+
+
+
+Конструктор обработчика 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em socket} & сокет клиента \\
+\hline
+{\em peer} & адрес клиента \\
+\hline
+{\em logger} & журнал \\
+\hline
+{\em auth} & база пользователей \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Методы}
+\Hypertarget{classClientHandler_a51bc7a8d97802d84b6e62832ef278f58}\label{classClientHandler_a51bc7a8d97802d84b6e62832ef278f58} 
+\index{ClientHandler@{ClientHandler}!handle@{handle}}
+\index{handle@{handle}!ClientHandler@{ClientHandler}}
+\doxysubsubsection{\texorpdfstring{handle()}{handle()}}
+{\footnotesize\ttfamily void Client\+Handler\+::handle (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Аутентификация и обработка векторов 
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{ClientHandler_8h}{Client\+Handler.\+h}}\item 
+\mbox{\hyperlink{ClientHandler_8cpp}{Client\+Handler.\+cpp}}\end{DoxyCompactItemize}

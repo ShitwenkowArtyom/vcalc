@@ -1,0 +1,26 @@
+\doxysection{Logger.\+h}
+\hypertarget{Logger_8h_source}{}\label{Logger_8h_source}\mbox{\hyperlink{Logger_8h}{См. документацию.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <fstream>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00009\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classLogger}{Logger}}\ \{}
+\DoxyCodeLine{00010\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00011\ \ \ \ \ \mbox{\hyperlink{classLogger_aefffc02e0c6c0ab09ec1f77fe35f6439}{Logger}}()\ =\ \textcolor{keyword}{delete};}
+\DoxyCodeLine{00012\ }
+\DoxyCodeLine{00017\ \ \ \ \ \mbox{\hyperlink{classLogger_aefffc02e0c6c0ab09ec1f77fe35f6439}{Logger}}(\textcolor{keyword}{const}\ std::string\&\ fileName);}
+\DoxyCodeLine{00018\ }
+\DoxyCodeLine{00023\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classLogger_a982d0787cc43350bc914fe5ed72f69c9}{logError}}(\textcolor{keyword}{const}\ std::string\&\ msg);}
+\DoxyCodeLine{00024\ }
+\DoxyCodeLine{00029\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classLogger_a9c03a110b6c88f0a1247a8940232ecda}{logWarning}}(\textcolor{keyword}{const}\ std::string\&\ msg);}
+\DoxyCodeLine{00030\ }
+\DoxyCodeLine{00035\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classLogger_a149be49eef4e894acfb90d6495f5c980}{logInfo}}(\textcolor{keyword}{const}\ std::string\&\ msg);}
+\DoxyCodeLine{00036\ }
+\DoxyCodeLine{00037\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00038\ \ \ \ \ std::ofstream\ file;\ }
+\DoxyCodeLine{00045\ \ \ \ \ \textcolor{keywordtype}{void}\ write(\textcolor{keyword}{const}\ std::string\&\ level,\ \textcolor{keyword}{const}\ std::string\&\ msg);}
+\DoxyCodeLine{00046\ \};}
+
+\end{DoxyCode}

@@ -1,0 +1,17 @@
+<map id="Logger.h" name="Logger.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="221,5,298,31"/>
+<area shape="rect" id="Node000002" href="$ClientHandler_8h.html" title=" " alt="" coords="13,79,135,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="218,38,105,81,103,76,216,33"/>
+<area shape="rect" id="Node000005" href="$Logger_8cpp.html" title=" " alt="" coords="160,79,252,104"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="245,43,217,80,213,77,240,40"/>
+<area shape="rect" id="Node000006" href="$Server_8h.html" title=" " alt="" coords="277,79,351,104"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="279,40,307,77,303,80,275,43"/>
+<area shape="rect" id="Node000007" href="$UserInterface_8cpp.html" title=" " alt="" coords="311,152,448,177"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="309,34,339,52,365,77,375,96,380,117,383,152,377,152,375,117,370,98,361,80,336,56,306,38"/>
+<area shape="rect" id="Node000003" href="$ClientHandler_8cpp.html" title=" " alt="" coords="5,152,143,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="77,118,77,152,71,152,71,118"/>
+<area shape="rect" id="Node000004" href="$Server_8cpp.html" title=" " alt="" coords="186,152,277,177"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="113,107,207,149,205,154,111,112"/>
+<area shape="poly" id="edge6_Node000006_Node000004" title=" " alt="" coords="292,115,247,154,243,150,289,111"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="336,113,371,150,367,154,332,116"/>
+</map>

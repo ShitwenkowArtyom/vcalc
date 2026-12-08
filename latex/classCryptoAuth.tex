@@ -1,0 +1,100 @@
+\doxysection{Класс Crypto\+Auth}
+\hypertarget{classCryptoAuth}{}\label{classCryptoAuth}\index{CryptoAuth@{CryptoAuth}}
+
+
+Криптографическая проверка аутентификации  
+
+
+
+
+{\ttfamily \#include $<$Crypto\+Auth.\+h$>$}
+
+\doxysubsubsection*{Открытые статические члены}
+\begin{DoxyCompactItemize}
+\item 
+static bool \mbox{\hyperlink{classCryptoAuth_a97130c02f098aabd87f515763e92bdcd}{verify\+Hash\+Sha1}} (const std\+::string \&hash\+Hex, const std\+::string \&salt\+Hex, const std\+::string \&password)
+\begin{DoxyCompactList}\small\item\em Проверяет хеш SHA1(соль + пароль) \end{DoxyCompactList}\item 
+static bool \mbox{\hyperlink{classCryptoAuth_a74cee2c9ea832a8876ad752c6857e565}{is\+Hex\+Upper}} (const std\+::string \&s)
+\begin{DoxyCompactList}\small\item\em Проверяет, что строка состоит из hex-\/символов в верхнем регистре \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Статические открытые данные}
+\begin{DoxyCompactItemize}
+\item 
+static constexpr std\+::size\+\_\+t \mbox{\hyperlink{classCryptoAuth_aa18395edf1840048f9c92346b0bb352c}{SALT\+\_\+\+HEX\+\_\+\+LEN}} = 16
+\begin{DoxyCompactList}\small\item\em длина соли в hex-\/символах \end{DoxyCompactList}\item 
+static constexpr std\+::size\+\_\+t \mbox{\hyperlink{classCryptoAuth_a9f8c6692149e865c5e03fb2e34cbf9f3}{HASH\+\_\+\+HEX\+\_\+\+LEN}} = 40
+\begin{DoxyCompactList}\small\item\em длина хеша SHA-\/1 в hex-\/символах \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Криптографическая проверка аутентификации 
+
+\doxysubsection{Методы}
+\Hypertarget{classCryptoAuth_a74cee2c9ea832a8876ad752c6857e565}\label{classCryptoAuth_a74cee2c9ea832a8876ad752c6857e565} 
+\index{CryptoAuth@{CryptoAuth}!isHexUpper@{isHexUpper}}
+\index{isHexUpper@{isHexUpper}!CryptoAuth@{CryptoAuth}}
+\doxysubsubsection{\texorpdfstring{isHexUpper()}{isHexUpper()}}
+{\footnotesize\ttfamily bool Crypto\+Auth\+::is\+Hex\+Upper (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{s }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Проверяет, что строка состоит из hex-\/символов в верхнем регистре 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em s} & проверяемая строка \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true если строка корректная 
+\end{DoxyReturn}
+\Hypertarget{classCryptoAuth_a97130c02f098aabd87f515763e92bdcd}\label{classCryptoAuth_a97130c02f098aabd87f515763e92bdcd} 
+\index{CryptoAuth@{CryptoAuth}!verifyHashSha1@{verifyHashSha1}}
+\index{verifyHashSha1@{verifyHashSha1}!CryptoAuth@{CryptoAuth}}
+\doxysubsubsection{\texorpdfstring{verifyHashSha1()}{verifyHashSha1()}}
+{\footnotesize\ttfamily bool Crypto\+Auth\+::verify\+Hash\+Sha1 (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{hash\+Hex,  }\item[{const std\+::string \&}]{salt\+Hex,  }\item[{const std\+::string \&}]{password }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Проверяет хеш SHA1(соль + пароль) 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em hash\+Hex} & ожидаемый хеш \\
+\hline
+{\em salt\+Hex} & соль \\
+\hline
+{\em password} & пароль \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true если хеш совпал 
+\end{DoxyReturn}
+
+
+\doxysubsection{Данные класса}
+\Hypertarget{classCryptoAuth_a9f8c6692149e865c5e03fb2e34cbf9f3}\label{classCryptoAuth_a9f8c6692149e865c5e03fb2e34cbf9f3} 
+\index{CryptoAuth@{CryptoAuth}!HASH\_HEX\_LEN@{HASH\_HEX\_LEN}}
+\index{HASH\_HEX\_LEN@{HASH\_HEX\_LEN}!CryptoAuth@{CryptoAuth}}
+\doxysubsubsection{\texorpdfstring{HASH\_HEX\_LEN}{HASH\_HEX\_LEN}}
+{\footnotesize\ttfamily constexpr std\+::size\+\_\+t Crypto\+Auth\+::\+HASH\+\_\+\+HEX\+\_\+\+LEN = 40\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [constexpr]}}
+
+
+
+длина хеша SHA-\/1 в hex-\/символах 
+
+\Hypertarget{classCryptoAuth_aa18395edf1840048f9c92346b0bb352c}\label{classCryptoAuth_aa18395edf1840048f9c92346b0bb352c} 
+\index{CryptoAuth@{CryptoAuth}!SALT\_HEX\_LEN@{SALT\_HEX\_LEN}}
+\index{SALT\_HEX\_LEN@{SALT\_HEX\_LEN}!CryptoAuth@{CryptoAuth}}
+\doxysubsubsection{\texorpdfstring{SALT\_HEX\_LEN}{SALT\_HEX\_LEN}}
+{\footnotesize\ttfamily constexpr std\+::size\+\_\+t Crypto\+Auth\+::\+SALT\+\_\+\+HEX\+\_\+\+LEN = 16\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [constexpr]}}
+
+
+
+длина соли в hex-\/символах 
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{CryptoAuth_8h}{Crypto\+Auth.\+h}}\item 
+\mbox{\hyperlink{CryptoAuth_8cpp}{Crypto\+Auth.\+cpp}}\end{DoxyCompactItemize}

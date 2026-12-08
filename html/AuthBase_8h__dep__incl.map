@@ -1,0 +1,17 @@
+<map id="AuthBase.h" name="AuthBase.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="215,5,311,31"/>
+<area shape="rect" id="Node000002" href="$AuthBase_8cpp.html" title=" " alt="" coords="5,79,116,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="219,38,94,81,93,76,217,33"/>
+<area shape="rect" id="Node000003" href="$ClientHandler_8h.html" title=" " alt="" coords="141,79,263,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="246,43,214,80,210,77,242,40"/>
+<area shape="rect" id="Node000006" href="$Server_8h.html" title=" " alt="" coords="287,79,362,104"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="284,40,317,77,313,80,280,43"/>
+<area shape="rect" id="Node000007" href="$UserInterface_8cpp.html" title=" " alt="" coords="331,152,468,177"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="314,33,347,51,376,77,387,96,395,116,401,151,396,152,390,117,383,98,372,80,344,56,311,38"/>
+<area shape="rect" id="Node000004" href="$ClientHandler_8cpp.html" title=" " alt="" coords="53,152,191,177"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="181,115,137,154,133,150,177,111"/>
+<area shape="rect" id="Node000005" href="$Server_8cpp.html" title=" " alt="" coords="215,152,306,177"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="222,113,253,150,249,154,218,116"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="307,116,273,154,269,150,303,113"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="348,111,389,150,385,154,345,115"/>
+</map>

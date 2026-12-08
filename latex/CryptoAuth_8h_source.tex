@@ -1,0 +1,22 @@
+\doxysection{Crypto\+Auth.\+h}
+\hypertarget{CryptoAuth_8h_source}{}\label{CryptoAuth_8h_source}\mbox{\hyperlink{CryptoAuth_8h}{См. документацию.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <cstddef>}}
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00005\ }
+\DoxyCodeLine{00009\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classCryptoAuth}{CryptoAuth}}\ \{}
+\DoxyCodeLine{00010\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00011\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{constexpr}\ std::size\_t\ \mbox{\hyperlink{classCryptoAuth_aa18395edf1840048f9c92346b0bb352c}{SALT\_HEX\_LEN}}\ =\ 16;\ }
+\DoxyCodeLine{00012\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keyword}{constexpr}\ std::size\_t\ \mbox{\hyperlink{classCryptoAuth_a9f8c6692149e865c5e03fb2e34cbf9f3}{HASH\_HEX\_LEN}}\ =\ 40;\ }
+\DoxyCodeLine{00021\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classCryptoAuth_a97130c02f098aabd87f515763e92bdcd}{verifyHashSha1}}(}
+\DoxyCodeLine{00022\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::string\&\ hashHex,}
+\DoxyCodeLine{00023\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::string\&\ saltHex,}
+\DoxyCodeLine{00024\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::string\&\ password}
+\DoxyCodeLine{00025\ \ \ \ \ );}
+\DoxyCodeLine{00026\ }
+\DoxyCodeLine{00032\ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classCryptoAuth_a74cee2c9ea832a8876ad752c6857e565}{isHexUpper}}(\textcolor{keyword}{const}\ std::string\&\ s);}
+\DoxyCodeLine{00033\ \};}
+
+\end{DoxyCode}

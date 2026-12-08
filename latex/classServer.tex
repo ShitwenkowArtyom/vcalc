@@ -1,0 +1,65 @@
+\doxysection{Класс Server}
+\hypertarget{classServer}{}\label{classServer}\index{Server@{Server}}
+
+
+TCP-\/сервер  
+
+
+
+
+{\ttfamily \#include $<$Server.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classServer_a53e9c6168d3d68801f715efb766b59dc}{Server}} (\mbox{\hyperlink{classLogger}{Logger}} \&logger, const \mbox{\hyperlink{classAuthBase}{Auth\+Base}} \&auth)
+\begin{DoxyCompactList}\small\item\em Конструктор сервера \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classServer_a4d176c377167c19a34dddab6cb9b6b8b}{run}} (const \mbox{\hyperlink{structParams}{Params}} \&params)
+\begin{DoxyCompactList}\small\item\em Принимает соединения и запускает обработчики \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+TCP-\/сервер 
+
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{classServer_a53e9c6168d3d68801f715efb766b59dc}\label{classServer_a53e9c6168d3d68801f715efb766b59dc} 
+\index{Server@{Server}!Server@{Server}}
+\index{Server@{Server}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{Server()}{Server()}}
+{\footnotesize\ttfamily Server\+::\+Server (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classLogger}{Logger}} \&}]{logger,  }\item[{const \mbox{\hyperlink{classAuthBase}{Auth\+Base}} \&}]{auth }\end{DoxyParamCaption})}
+
+
+
+Конструктор сервера 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em logger} & журнал \\
+\hline
+{\em auth} & база пользователей \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Методы}
+\Hypertarget{classServer_a4d176c377167c19a34dddab6cb9b6b8b}\label{classServer_a4d176c377167c19a34dddab6cb9b6b8b} 
+\index{Server@{Server}!run@{run}}
+\index{run@{run}!Server@{Server}}
+\doxysubsubsection{\texorpdfstring{run()}{run()}}
+{\footnotesize\ttfamily void Server\+::run (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{structParams}{Params}} \&}]{params }\end{DoxyParamCaption})}
+
+
+
+Принимает соединения и запускает обработчики 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em params} & параметры запуска \\
+\hline
+\end{DoxyParams}
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{Server_8h}{Server.\+h}}\item 
+\mbox{\hyperlink{Server_8cpp}{Server.\+cpp}}\end{DoxyCompactItemize}

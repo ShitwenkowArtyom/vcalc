@@ -1,0 +1,35 @@
+\doxysection{Client\+Handler.\+h}
+\hypertarget{ClientHandler_8h_source}{}\label{ClientHandler_8h_source}\mbox{\hyperlink{ClientHandler_8h}{См. документацию.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#pragma\ once}}
+\DoxyCodeLine{00002\ }
+\DoxyCodeLine{00003\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00004\ }
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{AuthBase_8h}{AuthBase.h}}"{}}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Calculator_8h}{Calculator.h}}"{}}}
+\DoxyCodeLine{00007\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Logger_8h}{Logger.h}}"{}}}
+\DoxyCodeLine{00008\ }
+\DoxyCodeLine{00012\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classClientHandler}{ClientHandler}}\ \{}
+\DoxyCodeLine{00013\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{00021\ \ \ \ \ \mbox{\hyperlink{classClientHandler}{ClientHandler}}(}
+\DoxyCodeLine{00022\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ socket,}
+\DoxyCodeLine{00023\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::string\&\ peer,}
+\DoxyCodeLine{00024\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classLogger}{Logger}}\&\ logger,}
+\DoxyCodeLine{00025\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{classAuthBase}{AuthBase}}\&\ auth}
+\DoxyCodeLine{00026\ \ \ \ \ );}
+\DoxyCodeLine{00027\ }
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classClientHandler_a51bc7a8d97802d84b6e62832ef278f58}{handle}}();}
+\DoxyCodeLine{00032\ }
+\DoxyCodeLine{00033\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keywordtype}{int}\ clientSocket;\ \ \ \ \ \ }
+\DoxyCodeLine{00035\ \ \ \ \ std::string\ peer;\ \ \ \ \ \ }
+\DoxyCodeLine{00036\ \ \ \ \ \mbox{\hyperlink{classLogger}{Logger}}\&\ logger;\ \ \ \ \ \ \ \ }
+\DoxyCodeLine{00037\ \ \ \ \ \textcolor{keyword}{const}\ \mbox{\hyperlink{classAuthBase}{AuthBase}}\&\ auth;\ \ }
+\DoxyCodeLine{00038\ \ \ \ \ \mbox{\hyperlink{classCalculator}{Calculator}}\ calculator;\ }
+\DoxyCodeLine{00039\ \ \ \ \ std::string\ login;\ \ \ \ \ }
+\DoxyCodeLine{00045\ \ \ \ \ \textcolor{keywordtype}{bool}\ authenticate();}
+\DoxyCodeLine{00046\ }
+\DoxyCodeLine{00050\ \ \ \ \ \textcolor{keywordtype}{void}\ processVectors();}
+\DoxyCodeLine{00051\ \};}
+
+\end{DoxyCode}

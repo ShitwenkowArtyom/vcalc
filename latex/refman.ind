@@ -1,0 +1,170 @@
+\begin{theindex}
+
+  \item {AuthBase}, \hyperpage{7}
+    \subitem {getPassword}, \hyperpage{7}
+    \subitem {load}, \hyperpage{8}
+    \subitem {size}, \hyperpage{8}
+  \item {AuthBase.cpp}, \hyperpage{25}
+  \item {AuthBase.h}, \hyperpage{25}
+  \item {AuthError}, \hyperpage{8}
+    \subitem {AuthError}, \hyperpage{10}
+  \item {authFile}
+    \subitem {Params}, \hyperpage{19}
+  \item {average}
+    \subitem {Calculator}, \hyperpage{10}
+
+  \indexspace
+
+  \item {Calculator}, \hyperpage{10}
+    \subitem {average}, \hyperpage{10}
+  \item {Calculator.cpp}, \hyperpage{27}
+  \item {Calculator.h}, \hyperpage{27}
+    \subitem {Vector}, \hyperpage{28}
+  \item {ClientHandler}, \hyperpage{11}
+    \subitem {ClientHandler}, \hyperpage{11}
+    \subitem {handle}, \hyperpage{12}
+  \item {ClientHandler.cpp}, \hyperpage{29}
+  \item {ClientHandler.h}, \hyperpage{29}
+  \item {CryptoAuth}, \hyperpage{12}
+    \subitem {HASH\_HEX\_LEN}, \hyperpage{13}
+    \subitem {isHexUpper}, \hyperpage{12}
+    \subitem {SALT\_HEX\_LEN}, \hyperpage{13}
+    \subitem {verifyHashSha1}, \hyperpage{13}
+  \item {CryptoAuth.cpp}, \hyperpage{30}
+  \item {CryptoAuth.h}, \hyperpage{31}
+
+  \indexspace
+
+  \item {errors.h}, \hyperpage{32}
+
+  \indexspace
+
+  \item {FileError}, \hyperpage{14}
+    \subitem {FileError}, \hyperpage{15}
+
+  \indexspace
+
+  \item {getDescription}
+    \subitem {UserInterface}, \hyperpage{23}
+  \item {getPassword}
+    \subitem {AuthBase}, \hyperpage{7}
+
+  \indexspace
+
+  \item {handle}
+    \subitem {ClientHandler}, \hyperpage{12}
+  \item {HASH\_HEX\_LEN}
+    \subitem {CryptoAuth}, \hyperpage{13}
+
+  \indexspace
+
+  \item {isHexUpper}
+    \subitem {CryptoAuth}, \hyperpage{12}
+
+  \indexspace
+
+  \item {load}
+    \subitem {AuthBase}, \hyperpage{8}
+  \item {logError}
+    \subitem {Logger}, \hyperpage{16}
+  \item {logFile}
+    \subitem {Params}, \hyperpage{19}
+  \item {Logger}, \hyperpage{15}
+    \subitem {logError}, \hyperpage{16}
+    \subitem {Logger}, \hyperpage{16}
+    \subitem {logInfo}, \hyperpage{16}
+    \subitem {logWarning}, \hyperpage{16}
+  \item {Logger.cpp}, \hyperpage{33}
+  \item {Logger.h}, \hyperpage{34}
+  \item {logInfo}
+    \subitem {Logger}, \hyperpage{16}
+  \item {logWarning}
+    \subitem {Logger}, \hyperpage{16}
+
+  \indexspace
+
+  \item {main}
+    \subitem {main.cpp}, \hyperpage{36}
+  \item {main.cpp}, \hyperpage{35}
+    \subitem {main}, \hyperpage{36}
+  \item {MSG\_NOSIGNAL}
+    \subitem {Network.cpp}, \hyperpage{37}
+
+  \indexspace
+
+  \item {Network.cpp}, \hyperpage{36}
+    \subitem {MSG\_NOSIGNAL}, \hyperpage{37}
+    \subitem {recvExact}, \hyperpage{37}
+    \subitem {recvMessage}, \hyperpage{38}
+    \subitem {sendAll}, \hyperpage{38}
+    \subitem {setSocketTimeouts}, \hyperpage{38}
+  \item {Network.h}, \hyperpage{39}
+    \subitem {recvExact}, \hyperpage{40}
+    \subitem {recvMessage}, \hyperpage{41}
+    \subitem {sendAll}, \hyperpage{41}
+    \subitem {setSocketTimeouts}, \hyperpage{41}
+  \item {NetworkError}, \hyperpage{17}
+    \subitem {NetworkError}, \hyperpage{18}
+
+  \indexspace
+
+  \item {Params}, \hyperpage{19}
+    \subitem {authFile}, \hyperpage{19}
+    \subitem {logFile}, \hyperpage{19}
+    \subitem {port}, \hyperpage{19}
+  \item {Params.h}, \hyperpage{42}
+  \item {parse}
+    \subitem {UserInterface}, \hyperpage{23}
+  \item {port}
+    \subitem {Params}, \hyperpage{19}
+
+  \indexspace
+
+  \item {recvExact}
+    \subitem {Network.cpp}, \hyperpage{37}
+    \subitem {Network.h}, \hyperpage{40}
+  \item {recvMessage}
+    \subitem {Network.cpp}, \hyperpage{38}
+    \subitem {Network.h}, \hyperpage{41}
+  \item {run}
+    \subitem {Server}, \hyperpage{20}
+    \subitem {UserInterface}, \hyperpage{23}
+
+  \indexspace
+
+  \item {SALT\_HEX\_LEN}
+    \subitem {CryptoAuth}, \hyperpage{13}
+  \item {sendAll}
+    \subitem {Network.cpp}, \hyperpage{38}
+    \subitem {Network.h}, \hyperpage{41}
+  \item {Server}, \hyperpage{20}
+    \subitem {run}, \hyperpage{20}
+    \subitem {Server}, \hyperpage{20}
+  \item {Server.cpp}, \hyperpage{43}
+  \item {Server.h}, \hyperpage{43}
+  \item {ServerError}, \hyperpage{21}
+    \subitem {ServerError}, \hyperpage{22}
+  \item {setSocketTimeouts}
+    \subitem {Network.cpp}, \hyperpage{38}
+    \subitem {Network.h}, \hyperpage{41}
+  \item {size}
+    \subitem {AuthBase}, \hyperpage{8}
+
+  \indexspace
+
+  \item {UserInterface}, \hyperpage{22}
+    \subitem {getDescription}, \hyperpage{23}
+    \subitem {parse}, \hyperpage{23}
+    \subitem {run}, \hyperpage{23}
+    \subitem {UserInterface}, \hyperpage{22}
+  \item {UserInterface.cpp}, \hyperpage{45}
+  \item {UserInterface.h}, \hyperpage{45}
+
+  \indexspace
+
+  \item {Vector}
+    \subitem {Calculator.h}, \hyperpage{28}
+  \item {verifyHashSha1}
+    \subitem {CryptoAuth}, \hyperpage{13}
+
+\end{theindex}
