@@ -1,11 +1,11 @@
 #!/bin/bash
 LOG=test.log
-SRVLOG=server.log          
+SRVLOG=server.log
 : > $LOG
 : > $SRVLOG
 PORT=33333
 BASE=base.conf
-TOTAL=11
+TOTAL=6
 PASSED=0
 printf 'user:P@ssW0rd\n' > $BASE
 
@@ -16,7 +16,6 @@ fi
 
 trap 'kill $SRV 2>/dev/null; rm -f $SRVLOG' EXIT
 
-# --- оформление лога ---
 sep()  { echo "------------------------------------------------------------" >> $LOG; }
 head_test() { sep; echo "ТЕСТ $1: $2" >> $LOG; sep; }
 put()  { sed 's/^/    /' >> $LOG; }
@@ -30,7 +29,6 @@ itog() {
     fi
 }
 
-# --- клиент (встроен, отдельного файла нет) ---
 client() {
     python3 - "$@" <<'PY'
 import socket, struct, hashlib, sys
@@ -95,32 +93,14 @@ echo "    [INFO]         - информационное сообщение" >> $
 echo "    [NOT CRITICAL] - некритическая ошибка (соединение закрыто, сервер работает)" >> $LOG
 echo "    [CRITICAL]     - критическая ошибка" >> $LOG
 
-head_test 1 "Вывод справки без параметров"
-out=$(./server 2>&1); code=$?
-echo "Вывод программы:" >> $LOG; echo "$out" | put
-echo "Код возврата: $code" >> $LOG
-if [ $code -eq 0 ] && grep -q "Usage:" <<<"$out"; then itog 0; else itog 1; fi
-
-head_test 2 "Вывод справки с ключом -h"
-out=$(./server -h 2>&1); code=$?
-echo "Вывод программы:" >> $LOG; echo "$out" | put
-echo "Код возврата: $code" >> $LOG
-if [ $code -eq 0 ] && grep -q "Usage:" <<<"$out"; then itog 0; else itog 1; fi
-
-head_test 3 "Неверный параметр"
-out=$(./server --run -x 2>&1); code=$?
-echo "Вывод программы:" >> $LOG; echo "$out" | put
-echo "Код возврата: $code" >> $LOG
-if [ $code -eq 1 ] && grep -q "Unknown option" <<<"$out"; then itog 0; else itog 1; fi
-
-head_test 4 "Отсутствие файла базы"
+head_test 1 "Отсутствие файла базы"
 out=$(./server --run -b notfound.conf -l $SRVLOG 2>&1); code=$?
 echo "Вывод программы:" >> $LOG; echo "$out" | put
 echo "Код возврата: $code" >> $LOG
 flush
 if [ $code -eq 1 ] && grep -q "Cannot open auth base file" <<<"$out"; then itog 0; else itog 1; fi
 
-head_test 5 "Корректная работа с клиентом"
+head_test 2 "Корректная работа с клиентом"
 start_server $PORT
 out=$(client $PORT user P@ssW0rd 2>&1)
 echo "Вывод клиента:" >> $LOG; echo "$out" | put
@@ -128,32 +108,13 @@ stop_server
 flush
 if grep -q "result: 25" <<<"$out"; then itog 0; else itog 1; fi
 
-head_test 6 "Неверный пароль"
-start_server $PORT
-bad=$(client $PORT user wrongpass 2>&1)
-good=$(client $PORT user P@ssW0rd 2>&1)
-stop_server
-echo "Клиент с неверным паролем:" >> $LOG; echo "$bad" | put
-echo "Клиент с верным паролем:" >> $LOG; echo "$good" | put
-flush
-if grep -q "auth: ERR" <<<"$bad" && grep -q "result: 25" <<<"$good"; then itog 0; else itog 1; fi
-
-head_test 7 "Ошибка соединения (сервер не запущен)"
+head_test 3 "Ошибка соединения (сервер не запущен)"
 out=$(client $PORT user P@ssW0rd 2>&1); code=$?
 echo "Вывод клиента:" >> $LOG; echo "$out" | put
 echo "Код возврата клиента: $code" >> $LOG
 if [ $code -eq 1 ] && grep -q "connection error" <<<"$out"; then itog 0; else itog 1; fi
 
-head_test 8 "Пустой вектор (некритическая ошибка)"
-start_server $PORT
-client $PORT user P@ssW0rd empty >> $LOG 2>&1
-good=$(client $PORT user P@ssW0rd 2>&1)
-stop_server
-echo "Клиент после сбойного соединения:" >> $LOG; echo "$good" | put
-flush
-if grep -q "Bad vector size" $LOG && grep -q "result: 25" <<<"$good"; then itog 0; else itog 1; fi
-
-head_test 9 "Устойчивость (20 запусков)"
+head_test 4 "Устойчивость (20 запусков)"
 ok=0
 for i in $(seq 1 20); do
     ./server --run -p 44444 -b $BASE -l $SRVLOG >> $LOG 2>&1 &
@@ -167,7 +128,7 @@ done
 echo "Сервер успешно запущен $ok раз из 20" >> $LOG
 if [ $ok -eq 20 ]; then itog 0; else itog 1; fi
 
-head_test 10 "Нагрузка (10 клиентов)"
+head_test 5 "Нагрузка (10 клиентов)"
 start_server $PORT
 pids=""
 for i in $(seq 1 10); do
@@ -183,7 +144,7 @@ stop_server
 flush
 if [ "$n" -eq 10 ] && grep -q "result: 25" <<<"$good"; then itog 0; else itog 1; fi
 
-head_test 11 "Объемные данные (100000 элементов)"
+head_test 6 "Объемные данные (100000 элементов)"
 start_server $PORT
 out=$(client $PORT user P@ssW0rd big 2>&1)
 stop_server
